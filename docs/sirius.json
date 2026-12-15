@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-14T04:06Z",
+ "updated": "2026-12-15T10:30Z",
  "games": [
-  {
-   "date": "2026-12-13",
-   "away": "BUF",
-   "home": "GB",
-   "away_ch": 193,
-   "home_ch": 192,
-   "national": 88,
-   "spanish": 194
-  },
-  {
-   "date": "2026-12-14",
-   "away": "PIT",
-   "home": "JAX",
-   "away_ch": 193,
-   "home_ch": 192,
-   "national": 88,
-   "spanish": 194
-  },
   {
    "date": "2026-12-17",
    "away": "SF",
@@ -45,42 +27,6 @@
    "home_ch": 195,
    "national": 88,
    "spanish": 196
-  },
-  {
-   "date": "2026-12-20",
-   "away": "BAL",
-   "home": "PIT",
-   "away_ch": 265,
-   "home_ch": 196,
-   "national": null,
-   "spanish": null
-  },
-  {
-   "date": "2026-12-20",
-   "away": "CLE",
-   "home": "NYG",
-   "away_ch": 264,
-   "home_ch": 194,
-   "national": null,
-   "spanish": null
-  },
-  {
-   "date": "2026-12-20",
-   "away": "NO",
-   "home": "TB",
-   "away_ch": 266,
-   "home_ch": 197,
-   "national": null,
-   "spanish": null
-  },
-  {
-   "date": "2026-12-20",
-   "away": "IND",
-   "home": "TEN",
-   "away_ch": 267,
-   "home_ch": 198,
-   "national": null,
-   "spanish": null
   },
   {
    "date": "2026-12-20",
@@ -111,10 +57,46 @@
   },
   {
    "date": "2026-12-20",
+   "away": "CLE",
+   "home": "NYG",
+   "away_ch": 264,
+   "home_ch": 194,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2026-12-20",
+   "away": "BAL",
+   "home": "PIT",
+   "away_ch": 265,
+   "home_ch": 196,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2026-12-20",
    "away": "JAX",
    "home": "HOU",
    "away_ch": 262,
    "home_ch": 193,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2026-12-20",
+   "away": "NO",
+   "home": "TB",
+   "away_ch": 266,
+   "home_ch": 197,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2026-12-20",
+   "away": "IND",
+   "home": "TEN",
+   "away_ch": 267,
+   "home_ch": 198,
    "national": null,
    "spanish": null
   },
