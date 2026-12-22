@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-21T21:25Z",
+ "updated": "2026-12-22T19:47Z",
  "games": [
-  {
-   "date": "2026-12-21",
-   "away": "NE",
-   "home": "KC",
-   "away_ch": 193,
-   "home_ch": 192,
-   "national": 88,
-   "spanish": 194
-  },
   {
    "date": "2026-12-24",
    "away": "HOU",
@@ -66,10 +57,19 @@
   },
   {
    "date": "2026-12-27",
-   "away": "CLE",
-   "home": "BAL",
-   "away_ch": 261,
-   "home_ch": 192,
+   "away": "TB",
+   "home": "ATL",
+   "away_ch": 262,
+   "home_ch": 193,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2026-12-27",
+   "away": "LAC",
+   "home": "MIA",
+   "away_ch": 264,
+   "home_ch": 194,
    "national": null,
    "spanish": null
   },
@@ -79,15 +79,6 @@
    "home": "NO",
    "away_ch": 265,
    "home_ch": 196,
-   "national": null,
-   "spanish": null
-  },
-  {
-   "date": "2026-12-27",
-   "away": "TB",
-   "home": "ATL",
-   "away_ch": 262,
-   "home_ch": 193,
    "national": null,
    "spanish": null
   },
@@ -111,10 +102,10 @@
   },
   {
    "date": "2026-12-27",
-   "away": "LAC",
-   "home": "MIA",
-   "away_ch": 264,
-   "home_ch": 194,
+   "away": "CLE",
+   "home": "BAL",
+   "away_ch": 261,
+   "home_ch": 192,
    "national": null,
    "spanish": null
   },
