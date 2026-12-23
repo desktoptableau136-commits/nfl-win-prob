@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:47Z",
+ "updated": "2026-12-23T19:26Z",
  "games": [
   {
    "date": "2026-12-24",
@@ -57,15 +57,6 @@
   },
   {
    "date": "2026-12-27",
-   "away": "TB",
-   "home": "ATL",
-   "away_ch": 262,
-   "home_ch": 193,
-   "national": null,
-   "spanish": null
-  },
-  {
-   "date": "2026-12-27",
    "away": "LAC",
    "home": "MIA",
    "away_ch": 264,
@@ -75,20 +66,11 @@
   },
   {
    "date": "2026-12-27",
-   "away": "ARI",
-   "home": "NO",
-   "away_ch": 265,
-   "home_ch": 196,
+   "away": "TB",
+   "home": "ATL",
+   "away_ch": 262,
+   "home_ch": 193,
    "national": null,
-   "spanish": null
-  },
-  {
-   "date": "2026-12-27",
-   "away": "NE",
-   "home": "NYJ",
-   "away_ch": 266,
-   "home_ch": 197,
-   "national": 99,
    "spanish": null
   },
   {
@@ -106,6 +88,24 @@
    "home": "BAL",
    "away_ch": 261,
    "home_ch": 192,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2026-12-27",
+   "away": "NE",
+   "home": "NYJ",
+   "away_ch": 266,
+   "home_ch": 197,
+   "national": 99,
+   "spanish": null
+  },
+  {
+   "date": "2026-12-27",
+   "away": "ARI",
+   "home": "NO",
+   "away_ch": 265,
+   "home_ch": 196,
    "national": null,
    "spanish": null
   },
@@ -140,6 +140,150 @@
    "date": "2026-12-28",
    "away": "NYG",
    "home": "DET",
+   "away_ch": 193,
+   "home_ch": 192,
+   "national": 88,
+   "spanish": 194
+  },
+  {
+   "date": "2026-12-31",
+   "away": "BAL",
+   "home": "CIN",
+   "away_ch": 193,
+   "home_ch": 192,
+   "national": 88,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-02",
+   "away": "WSH",
+   "home": "JAX",
+   "away_ch": 193,
+   "home_ch": 192,
+   "national": 88,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-02",
+   "away": "KC",
+   "home": "LAC",
+   "away_ch": 193,
+   "home_ch": 192,
+   "national": 88,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "LAR",
+   "home": "TB",
+   "away_ch": 261,
+   "home_ch": 192,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "MIN",
+   "home": "NYJ",
+   "away_ch": 267,
+   "home_ch": 198,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "SEA",
+   "home": "CAR",
+   "away_ch": 263,
+   "home_ch": 195,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "PIT",
+   "home": "TEN",
+   "away_ch": 268,
+   "home_ch": 199,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "NO",
+   "home": "ATL",
+   "away_ch": 262,
+   "home_ch": 193,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "BUF",
+   "home": "MIA",
+   "away_ch": 266,
+   "home_ch": 197,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "NYG",
+   "home": "DAL",
+   "away_ch": 265,
+   "home_ch": 196,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "IND",
+   "home": "CLE",
+   "away_ch": 264,
+   "home_ch": 194,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "LV",
+   "home": "ARI",
+   "away_ch": 269,
+   "home_ch": 200,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "PHI",
+   "home": "SF",
+   "away_ch": 262,
+   "home_ch": 193,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "DET",
+   "home": "CHI",
+   "away_ch": 261,
+   "home_ch": 192,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "DEN",
+   "home": "NE",
+   "away_ch": 193,
+   "home_ch": 192,
+   "national": 88,
+   "spanish": 194
+  },
+  {
+   "date": "2027-01-04",
+   "away": "HOU",
+   "home": "GB",
    "away_ch": 193,
    "home_ch": 192,
    "national": 88,
