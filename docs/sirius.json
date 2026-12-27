@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-26T17:54Z",
+ "updated": "2026-12-27T18:19Z",
  "games": [
   {
-   "date": "2026-12-26",
-   "away": "CIN",
-   "home": "IND",
-   "away_ch": 193,
-   "home_ch": 192,
-   "national": 88,
-   "spanish": null
-  },
-  {
-   "date": "2026-12-26",
-   "away": "WSH",
-   "home": "MIN",
-   "away_ch": 195,
-   "home_ch": 194,
-   "national": 88,
+   "date": "2026-12-27",
+   "away": "TB",
+   "home": "ATL",
+   "away_ch": 262,
+   "home_ch": 193,
+   "national": null,
    "spanish": null
   },
   {
    "date": "2026-12-27",
-   "away": "CLE",
-   "home": "BAL",
-   "away_ch": 261,
-   "home_ch": 192,
+   "away": "CAR",
+   "home": "PIT",
+   "away_ch": 263,
+   "home_ch": 195,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2026-12-27",
+   "away": "LAC",
+   "home": "MIA",
+   "away_ch": 264,
+   "home_ch": 194,
    "national": null,
    "spanish": null
   },
@@ -39,19 +39,10 @@
   },
   {
    "date": "2026-12-27",
-   "away": "CAR",
-   "home": "PIT",
-   "away_ch": 263,
-   "home_ch": 195,
-   "national": null,
-   "spanish": null
-  },
-  {
-   "date": "2026-12-27",
-   "away": "TB",
-   "home": "ATL",
-   "away_ch": 262,
-   "home_ch": 193,
+   "away": "CLE",
+   "home": "BAL",
+   "away_ch": 261,
+   "home_ch": 192,
    "national": null,
    "spanish": null
   },
@@ -61,15 +52,6 @@
    "home": "NO",
    "away_ch": 265,
    "home_ch": 196,
-   "national": null,
-   "spanish": null
-  },
-  {
-   "date": "2026-12-27",
-   "away": "LAC",
-   "home": "MIA",
-   "away_ch": 264,
-   "home_ch": 194,
    "national": null,
    "spanish": null
   },
@@ -138,10 +120,28 @@
   },
   {
    "date": "2027-01-03",
-   "away": "NO",
-   "home": "ATL",
-   "away_ch": 262,
-   "home_ch": 193,
+   "away": "PIT",
+   "home": "TEN",
+   "away_ch": 268,
+   "home_ch": 199,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "LAR",
+   "home": "TB",
+   "away_ch": 261,
+   "home_ch": 192,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "MIN",
+   "home": "NYJ",
+   "away_ch": 267,
+   "home_ch": 198,
    "national": null,
    "spanish": null
   },
@@ -165,6 +165,15 @@
   },
   {
    "date": "2027-01-03",
+   "away": "IND",
+   "home": "CLE",
+   "away_ch": 264,
+   "home_ch": 194,
+   "national": null,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
    "away": "BUF",
    "home": "MIA",
    "away_ch": 266,
@@ -174,37 +183,10 @@
   },
   {
    "date": "2027-01-03",
-   "away": "MIN",
-   "home": "NYJ",
-   "away_ch": 267,
-   "home_ch": 198,
-   "national": null,
-   "spanish": null
-  },
-  {
-   "date": "2027-01-03",
-   "away": "LAR",
-   "home": "TB",
-   "away_ch": 261,
-   "home_ch": 192,
-   "national": null,
-   "spanish": null
-  },
-  {
-   "date": "2027-01-03",
-   "away": "PIT",
-   "home": "TEN",
-   "away_ch": 268,
-   "home_ch": 199,
-   "national": null,
-   "spanish": null
-  },
-  {
-   "date": "2027-01-03",
-   "away": "IND",
-   "home": "CLE",
-   "away_ch": 264,
-   "home_ch": 194,
+   "away": "NO",
+   "home": "ATL",
+   "away_ch": 262,
+   "home_ch": 193,
    "national": null,
    "spanish": null
   },
@@ -219,19 +201,19 @@
   },
   {
    "date": "2027-01-03",
-   "away": "DET",
-   "home": "CHI",
-   "away_ch": 261,
-   "home_ch": 192,
+   "away": "PHI",
+   "home": "SF",
+   "away_ch": 262,
+   "home_ch": 193,
    "national": null,
    "spanish": null
   },
   {
    "date": "2027-01-03",
-   "away": "PHI",
-   "home": "SF",
-   "away_ch": 262,
-   "home_ch": 193,
+   "away": "DET",
+   "home": "CHI",
+   "away_ch": 261,
+   "home_ch": 192,
    "national": null,
    "spanish": null
   },
