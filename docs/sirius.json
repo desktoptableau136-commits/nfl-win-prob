@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:36Z",
+ "updated": "2026-12-31T20:22Z",
  "games": [
   {
    "date": "2026-12-31",
@@ -97,7 +97,7 @@
    "home": "CAR",
    "away_ch": 263,
    "home_ch": 195,
-   "national": null,
+   "national": 97,
    "spanish": null
   },
   {
@@ -124,7 +124,7 @@
    "home": "CHI",
    "away_ch": 261,
    "home_ch": 192,
-   "national": null,
+   "national": 97,
    "spanish": null
   },
   {
