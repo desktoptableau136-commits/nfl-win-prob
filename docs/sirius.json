@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-31T20:22Z",
+ "updated": "2027-01-01T20:39Z",
  "games": [
-  {
-   "date": "2026-12-31",
-   "away": "BAL",
-   "home": "CIN",
-   "away_ch": 193,
-   "home_ch": 192,
-   "national": 88,
-   "spanish": null
-  },
   {
    "date": "2027-01-02",
    "away": "WSH",
@@ -39,10 +30,10 @@
   },
   {
    "date": "2027-01-03",
-   "away": "PIT",
-   "home": "TEN",
-   "away_ch": 268,
-   "home_ch": 199,
+   "away": "LAR",
+   "home": "TB",
+   "away_ch": 261,
+   "home_ch": 192,
    "national": null,
    "spanish": null
   },
@@ -57,19 +48,10 @@
   },
   {
    "date": "2027-01-03",
-   "away": "LAR",
-   "home": "TB",
-   "away_ch": 261,
-   "home_ch": 192,
-   "national": null,
-   "spanish": null
-  },
-  {
-   "date": "2027-01-03",
-   "away": "MIN",
-   "home": "NYJ",
-   "away_ch": 267,
-   "home_ch": 198,
+   "away": "PIT",
+   "home": "TEN",
+   "away_ch": 268,
+   "home_ch": 199,
    "national": null,
    "spanish": null
   },
@@ -98,6 +80,15 @@
    "away_ch": 263,
    "home_ch": 195,
    "national": 97,
+   "spanish": null
+  },
+  {
+   "date": "2027-01-03",
+   "away": "MIN",
+   "home": "NYJ",
+   "away_ch": 267,
+   "home_ch": 198,
+   "national": null,
    "spanish": null
   },
   {
